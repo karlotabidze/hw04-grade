@@ -1,5 +1,5 @@
-const score = Number(process.argv[2] || "87");
-
+// grade.js - grade for a score from 0 to 100
+const score = 87;
 let grade;
 if (score >= 91) {
   grade = "A";
@@ -15,28 +15,27 @@ if (score >= 91) {
   grade = "F";
 }
 
-const result = score >= 51 ? "passed" : "not passed";
+const status = score >= 51 ? "passed" : "not passed";
 
-let message;
+console.log("ქულა: " + score + ", შეფასება: " + grade + ", " + status);
+
 switch (grade) {
   case "A":
-    message = "შესანიშნავია!";
+    console.log("შესანიშნავია!");
     break;
   case "B":
-    message = "ძალიან კარგია!";
+    console.log("ძალიან კარგია!");
     break;
   case "C":
-    message = "კარგია.";
+    console.log("კარგია.");
     break;
   case "D":
-    message = "დამაკმაყოფილებელია.";
+    console.log("დამაკმაყოფილებელია.");
     break;
   case "E":
-    message = "ძლივს ჩააბარე.";
+    console.log("ძლივს ჩააბარე.");
     break;
   default:
-    message = "ვერ ჩააბარე, სცადე თავიდან.";
+    console.log("ვერ ჩააბარე, სცადე თავიდან.");
     break;
 }
-
-console.log("ქულა: " + score + ", შეფასება: " + grade + ", " + result + ", " + message);
